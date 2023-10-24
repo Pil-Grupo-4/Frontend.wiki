@@ -12,5 +12,3 @@ En cuanto a la organización del proyecto nos encontrábamos lunes, miércoles y
 
 ## Aqui esta el enlace donde se encuentra nuestro Backlog
 `https://docs.google.com/spreadsheets/d/1KS5a_Oz8Yh34g03FZAOzOK1ADfanHFHV/edit#gid=1014978083`
-
-## Los Resultados de nuestra pagina
