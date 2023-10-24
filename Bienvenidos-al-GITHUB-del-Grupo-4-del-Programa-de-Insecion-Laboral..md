@@ -7,7 +7,7 @@ En cuanto a la organización del proyecto nos encontrábamos lunes, miércoles y
 * Ivo GARRAZA https://github.com/IvoGarraza
 * Joaquin COLOMAR https://github.com/JoaColomar
 * Juan Ignacio ANGELONI https://github.com/JuanIAngeloni
-* Lautaro Ezequiel SUAREZ https://github.com/Lautisuarez
+* Matias LLanes https://github.com/
 * Lisandro JUNCOS https://github.com/Lijuncos
 
 ## Aqui esta el enlace donde se encuentra nuestro Backlog
