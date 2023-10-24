@@ -1,5 +1,7 @@
 La realizacion del segundo sprint se llevo a cabo durante el mes de Agosto. Este proyecto fue organizado por el Programa de Insecion Laboral y lo llevo a cabo estudiantes del programa.
 Nuestro Proyecto se llamo Broker Arg., esta plataforma te permite poder "invertir" tu dinero; los usuarios podran ver los movimiento de su dinero y podran ver las modificaciones de las monedas.
+
+En cuanto a la organización del proyecto nos encontrábamos lunes, miércoles y viernes para solucionar diferentes problemas.
 ### Los desarrolladores de este proyecto son: 
 * Rodrigo ARANDA ( Scrum Master) https://github.com/rodrigoargfth
 * Ivo GARRAZA https://github.com/IvoGarraza
